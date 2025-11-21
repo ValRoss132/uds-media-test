@@ -1,5 +1,5 @@
 type IconProps = {
-    name: "subway" | "point" | "route" | "heart" | "star" | "pic" | "cam" | "360" | "home";
+    name: "subway" | "point" | "route" | "heart" | "stars" | "stars-filled" | "pic" | "cam" | "360" | "home";
     className?: string;
 };
 
