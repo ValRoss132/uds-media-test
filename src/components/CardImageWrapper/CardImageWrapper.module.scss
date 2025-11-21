@@ -1,0 +1,29 @@
+$top: 1rem;
+$indent: 1rem;
+
+.imageWrapper {
+    position: relative;
+    width: 100%;
+
+    .image {
+        border-radius: 4px;
+        object-fit: cover;
+        width: 100%;
+    }
+
+    .imageControlsGroup {
+        position: absolute;
+        top: $top;
+        right: $indent;
+    }
+
+    .homeButton {
+        position: absolute;
+        top: $top;
+        left: $indent;
+
+        &:hover {
+            color: black
+        }
+    }
+}

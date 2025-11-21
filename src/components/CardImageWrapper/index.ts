@@ -1,0 +1,1 @@
+export { CardImageWrapper } from './CardImageWrapper';
