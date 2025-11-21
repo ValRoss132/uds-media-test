@@ -1,0 +1,22 @@
+.cardTitleWrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    .cardTitleText {
+
+        &.favorite {
+            color: #FF4338;
+        }
+    }
+
+    .cardTitleIcon {
+        color: #131921;
+        fill: none;
+        
+        &.favorite {
+            color: #FF4338;
+            fill: #FF4338;
+        }
+    }
+}
