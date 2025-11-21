@@ -10,10 +10,12 @@ type RatingStarsProps = {
 
 export const RatingStars: React.FC<RatingStarsProps> = ({ className, rating }) => (
     <div className={`${styles.ratingStars} ${className ?? ""}`}>
-        <Icon name="stars" className={styles.starsBase} />
-
-        <div className={styles.starsFillWrapper} style={{ width: `${rating * 20}%` }}>
-            <Icon name="stars-filled" className={styles.starsFill} />
+        <div className={styles.starsContainer}>
+            <Icon name="stars" className={styles.starsBase} />
+            <div className={styles.starsFillWrapper} style={{ width: `${rating * 20}%` }}>
+                <Icon name="stars-filled" className={styles.starsFill} />
+            </div>
         </div>
+        <span className={styles.ratingValue}>{rating}</span>
     </div>
 );

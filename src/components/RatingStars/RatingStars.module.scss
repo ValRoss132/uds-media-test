@@ -1,8 +1,14 @@
 .ratingStars {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.starsContainer {
     position: relative;
-    display: inline-block;
     width: 96px;
     height: 16px;
+    flex-shrink: 0;
 }
 
 .starsBase,
@@ -19,4 +25,9 @@
     height: 100%;
     overflow: hidden;
     pointer-events: none;
+}
+
+.ratingValue {
+    font-size: 14px;
+    line-height: 1;
 }
