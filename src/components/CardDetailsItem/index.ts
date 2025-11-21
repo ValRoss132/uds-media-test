@@ -1,0 +1,1 @@
+export { CardDetailsItem } from './CardDetailsItem'
