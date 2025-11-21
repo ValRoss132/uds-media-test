@@ -1,12 +1,13 @@
 $top: 1rem;
 $indent: 1rem;
+$radius: 4px;
 
 .imageWrapper {
     position: relative;
     width: 100%;
 
     .image {
-        border-radius: 4px;
+        border-radius: $radius;
         object-fit: cover;
         width: 100%;
     }
@@ -25,5 +26,13 @@ $indent: 1rem;
         &:hover {
             color: black
         }
+    }
+
+    .imageDescription {
+        position: absolute;
+        bottom: 0;
+        overflow: hidden;
+        border-bottom-left-radius: $radius;
+        border-bottom-right-radius: $radius;
     }
 }
