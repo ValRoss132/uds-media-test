@@ -15,6 +15,7 @@
 
 body {
   margin: 0;
+  padding: 1rem;
   display: grid;
   place-items: center;
   min-width: 320px;
@@ -38,9 +39,10 @@ button {
   border: none;
   outline: none;
   background: none;
+  cursor: pointer;
 }
 
-@media (min-width: 756px) {
+@media (min-width: 1025px) {
   :root {
     font-size: 16px;
   }
