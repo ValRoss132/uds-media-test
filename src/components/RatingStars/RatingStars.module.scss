@@ -1,33 +1,19 @@
 .ratingStars {
-    display: inline-flex;
-    align-items: center;
+    display: flex;
+    align-items: center; 
     gap: 10px;
+
+    .starsWrapper {
+        display: flex;
+        gap: 4px;
+    }
+
+    .ratingValue {
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 1;
+    }   
 }
 
-.starsContainer {
-    position: relative;
-    width: 96px;
-    height: 16px;
-    flex-shrink: 0;
-}
 
-.starsBase,
-.starsFill {
-    width: 100%;
-    height: 100%;
-    display: block;
-}
 
-.starsFillWrapper {
-    position: absolute;
-    top: 0;
-    left: 0;
-    height: 100%;
-    overflow: hidden;
-    pointer-events: none;
-}
-
-.ratingValue {
-    font-size: 14px;
-    line-height: 1;
-}

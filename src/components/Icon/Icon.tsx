@@ -1,7 +1,7 @@
 import type React from "react";
 
 type IconProps = {
-    name: "subway" | "point" | "route" | "heart" | "stars" | "stars-filled" | "pic" | "cam" | "360" | "home";
+    name: "subway" | "point" | "route" | "heart" | "star" | "star-filled" | "pic" | "cam" | "360" | "home";
     width?: number;
     height?: number;
     className?: string;
