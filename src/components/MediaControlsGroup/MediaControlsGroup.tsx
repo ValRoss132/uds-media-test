@@ -7,21 +7,15 @@ type MediaControlGroupProps = {
     className?: string;
 };
 
-const ICONS: { name: "pic" | "360" | "cam"; width: number; height: number }[] = [
+const ICONS: { name: "pic" | "360" | "cam" }[] = [
     {
         name: "pic",
-        width: 22,
-        height: 19,
     },
     {
         name: "360",
-        width: 22,
-        height: 22,
     },
     {
         name: "cam",
-        width: 22,
-        height: 14,
     },
 ];
 
@@ -29,8 +23,8 @@ export const MediaControlsGroup: React.FC<MediaControlGroupProps> = ({ className
     return (
         <div className={className}>
             <div className={styles.controlsGroupWrapper}>
-                {ICONS.map(({ name, width, height }) => (
-                    <Icon className={styles.controlsGroupItem} key={name} name={name} width={width} height={height} />
+                {ICONS.map(({ name }) => (
+                    <Icon className={styles.controlsGroupItem} key={name} name={name} />
                 ))}
             </div>
         </div>

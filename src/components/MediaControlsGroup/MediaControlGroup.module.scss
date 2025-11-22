@@ -1,7 +1,20 @@
+$item-size: 1.5rem;
+
 .controlsGroupWrapper {
-    padding: 0.4rem 0.5rem;
+    padding: 0.5em 0.8em;
     display: flex;
     align-items: center;
-    gap: 1.5rem;
+    gap: 1.5em;
     background-color: #FFFFFFCC;
+    box-sizing: border-box;
+
+    .controlsGroupItem {
+        width: $item-size;
+        height: $item-size;
+        cursor: pointer;
+
+        &:hover {
+            opacity: 0.5;
+        }
+    }
 }
