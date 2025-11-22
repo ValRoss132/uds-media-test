@@ -1,0 +1,43 @@
+.cardContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+    max-width: 300px;
+    background-color: #fff;
+    color: #000;
+
+    .imageWrapper {
+        width: 100%;
+
+        .image {
+            object-fit: cover;
+            width: 100%;
+        }
+    }
+
+    .cardInfo {
+        display: flex;
+        flex-direction: column;
+        gap: 0.7rem;
+
+        .cardButton {
+            font-size: 1rem;
+            width: 100%;
+            padding: 1rem 0;
+            border-radius: 4px;
+            color: #fff;
+            background-color: #F2352A;
+            transition: filter 0.3s ease;
+
+            &:hover {
+                filter: brightness(0.9);
+            }
+        }
+    }
+}
+
+@media (min-width: 756px) {
+    .cardContainer {
+        max-width: 420px;
+    }
+}
