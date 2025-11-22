@@ -1,10 +1,18 @@
 .detailsItemWrapper {
     display: flex;
-    align-items: center;
+    align-items: flex-start;
     gap: 10px;
 
     .detailsItemText {
         color: #898C90;
         font-size: 1rem;
+        font-weight: 500;
+        line-height: 1rem;
+    }
+
+    .cardDetailsIcon {
+        flex-shrink: 0;
+        width: 1rem;
+        height: 1rem;
     }
 }

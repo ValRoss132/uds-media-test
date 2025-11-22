@@ -8,6 +8,7 @@
 
     .imageWrapper {
         width: 100%;
+        min-width: 100%;
 
         .image {
             object-fit: cover;
@@ -36,7 +37,29 @@
     }
 }
 
-@media (min-width: 756px) {
+@media (min-width: 576px) and (max-width: 1024px) {
+    .cardContainer {
+        flex-direction: row;
+        max-width: 688px;
+        
+        .imageWrapper {
+            flex: 0 0 50%;
+            box-sizing: border-box;
+
+            .image {
+                height: 100%;
+            }
+        }
+
+        .cardInfo {
+            flex: 1 0 50%;
+            max-width: 50%;
+        }
+        
+    }
+}
+
+@media (min-width: 1025px) {
     .cardContainer {
         max-width: 420px;
     }

@@ -8,18 +8,22 @@
     .cardDetailsWrapper {
         flex-direction: row;
         flex-wrap: wrap;
+        gap: 0.5rem;
         align-items: flex-start;
 
         & > * {
+            box-sizing: border-box;
 
             &:nth-child(1) {
-                width: 66%;
+                width: 60%;
+                flex-shrink: 0;
             }
             &:nth-child(3) {
+                flex-shrink: 0;
                 order: 2;
             }
             &:nth-child(2) {
-                width: 66%;
+                width: 60%;
                 order: 3;
             }
         }

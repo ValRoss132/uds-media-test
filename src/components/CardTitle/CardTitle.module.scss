@@ -2,8 +2,14 @@
     display: flex;
     align-items: flex-start;
     justify-content: space-between;
+    gap: 0.5rem;
 
     .cardTitleText {
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        text-overflow: ellipsis;
         font-size: 1.3rem;
 
         &.favorite {
@@ -14,10 +20,18 @@
     .cardTitleIcon {
         color: #131921;
         fill: none;
+
+        &:hover {
+            opacity: 0.7;
+        }
         
         &.favorite {
             color: #FF4338;
             fill: #FF4338;
+
+            &:hover {
+                filter: brightness(0.9);
+            }
         }
     }
 }
