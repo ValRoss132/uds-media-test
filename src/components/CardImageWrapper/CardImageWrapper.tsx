@@ -17,7 +17,7 @@ export const CardImageWrapper: React.FC<CardImageWrapperProps> = ({ src, alt, de
             <img className={styles.image} src={src} alt={alt} />
             <MediaControlsGroup className={styles.imageControlsGroup} />
             <button className={styles.homeButton}>
-                <Icon name="home" width={36} height={36} />
+                <Icon name="home" />
             </button>
             {description && <ImageDescription className={styles.imageDescription}>{description}</ImageDescription>}
         </div>
