@@ -39,22 +39,22 @@ export const mockCards = [
         address: 'ул. Юности, д. 2, стр. 1, ВАО',
         subway: 'Арбатская, 3 мин',
         distance: '3 км от вас',
-        rating: 4.3,
+        rating: 3.5,
         img: imageMoskvaKino,
-        description: 'Я видел несколько статей с исследованиями по брейкпойнтам. Количество устройств и их разные размеры экранов в наши дни просто поражают. Как разработчик, какие брейкпойнты вы обычно используете, чтобы было меньше всего проблем с кодом? Заранее спасибо.',
+        description: '',
         isFavorite: false,
         showLinkButton: false
     },
     {
         id: 3,
         title: 'Городская усадьба С.Б.Куракина. Главный дом',
-        address: 'ул. Юности, д. 2, стр. 1, ВАО',
+        address: 'ул. Проспект забытой Юности, д. 2, стр. 1, ВАО',
         subway: 'Арбатская, 3 мин',
         distance: '3 км от вас',
         rating: 5.0,
         img: imageKurakina,
         description: '',
-        isFavorite: false,
+        isFavorite: true,
         showLinkButton: false
     },
     {
@@ -65,21 +65,21 @@ export const mockCards = [
         distance: '3 км от вас',
         rating: 4.95,
         img: imageUsadba,
-        description: '',
+        description: 'Уникальный исторический комплекс памятников XVII—XIX веков, связанный с важнейшими событиями в истории Российского государства. Издревле эта территория была частью сплошных зелёных массивов, окружавших древнюю Москву, и служила для царской охоты. Усадьба расположена на уникальном рукотворном острове, созданном по повелению второго царя из рода Романовых Алексея Михайловича, отца Петра I.',
         isFavorite: false,
         showLinkButton: false
     },
     {
         id: 5,
-        title: 'Городская усадьба И.Т. Рахманова, Н.Л. Бухвостова, С...',
+        title: 'Городская усадьба И.Т. Рахманова, Н.Л. Бухвостова, И еще куча всего интересного',
         address: 'ул. Юности, д. 2, стр. 1, ВАО',
         subway: 'Арбатская, 3 мин',
         distance: '3 км от вас',
         rating: 2.2,
         img: imageRakhmanov,
         description: '',
-        isFavorite: false,
-        showLinkButton: false
+        isFavorite: true,
+        showLinkButton: true
     },
     {
         id: 6,
