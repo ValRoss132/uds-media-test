@@ -1,16 +1,16 @@
-$item-size: 1.5rem;
+@import '../../styles/variables';
 
 .controlsGroupWrapper {
-    padding: 0.5em 0.8em;
     display: flex;
     align-items: center;
-    gap: 1.5em;
-    background-color: #FFFFFFCC;
+    gap: $control-group-gap;
+    padding: $spacing-em-xs $spacing-em-s;
+    background-color: $background-color-controls-overlay;
     box-sizing: border-box;
 
     .controlsGroupItem {
-        width: $item-size;
-        height: $item-size;
+        width: $icon-size-md;
+        height: $icon-size-md;
         cursor: pointer;
 
         &:hover {

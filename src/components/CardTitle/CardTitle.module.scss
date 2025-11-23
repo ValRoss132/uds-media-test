@@ -1,24 +1,23 @@
+@import '../../styles/variables';
+@import '../../styles/mixins';
+
 .cardTitleWrapper {
     display: flex;
     align-items: flex-start;
     justify-content: space-between;
-    gap: 0.5rem;
+    gap: $spacing-xs;
 
     .cardTitleText {
-        display: -webkit-box;
-        -webkit-line-clamp: 2;
-        -webkit-box-orient: vertical;
-        overflow: hidden;
-        text-overflow: ellipsis;
-        font-size: 1.3rem;
+        @include line-clamp();
+        font-size: $font-size-head;
 
         &.favorite {
-            color: #FF4338;
+            color: $color-accent;
         }
     }
 
     .cardTitleIcon {
-        color: #131921;
+        color: $color-primary;
         fill: none;
 
         &:hover {
@@ -26,12 +25,9 @@
         }
         
         &.favorite {
-            color: #FF4338;
-            fill: #FF4338;
-
-            &:hover {
-                filter: brightness(0.9);
-            }
+            @include hover-effect();
+            color: $color-accent;
+            fill: $color-accent;
         }
     }
 }

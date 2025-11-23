@@ -1,16 +1,18 @@
+@import '../../styles/variables';
+
 .ratingStars {
     display: flex;
     align-items: center; 
-    gap: 10px;
+    gap: $spacing-s;
 
     .starsWrapper {
         display: flex;
-        gap: 4px;
+        gap: $spacing-xxs;
     }
 
     .ratingValue {
-        font-size: 14px;
-        font-weight: 400;
+        font-size: $font-size-rating-value;
+        font-weight: $font-weight-regular;
         line-height: 1;
     }   
 }

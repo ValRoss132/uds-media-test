@@ -1,11 +1,12 @@
+@import '../../styles/variables';
+@import '../../styles/mixins';
+
 .cardList {
     display: grid;
     grid-template-columns: 1fr;
-    gap: 50px 30px;
-}
+    gap: $grid-gap-vertical $grid-gap-horizontal;
 
-@media (min-width: 1025px) {
-    .cardList {
+    @include desktop {
         grid-template-columns: repeat(3, 1fr);
     }
 }

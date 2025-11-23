@@ -1,0 +1,83 @@
+// ===================================
+// 1. ЦВЕТА
+// ===================================
+
+$color-white: #ffffff;
+$color-primary: #131921;
+$color-secondary: #898C90;
+$color-accent: #F2352A;
+
+// Цвета для оверлеев и фонов с прозрачностью.
+$background-color-black-transparent: #00000080; 
+$background-color-controls-overlay: #FFFFFFCC;
+
+// ===================================
+// 2. ТИПОГРАФИКА
+// ===================================
+
+// Размеры шрифтов, основанные на REM
+$font-size-sm: 0.8rem; // Размер для мелкого текста
+$font-size-base: 1rem; // Базовый размер шрифта
+$font-size-head: 1.3rem; // Размер для заголовков карточек
+
+// Фиксированный размер шрифта для рейтинга
+$font-size-rating-value: 14px;
+
+// Толщина шрифта 
+$font-weight-regular: 400;
+$font-weight-medium: 500;
+
+// Высота строки 
+$line-height-lg: 160%; // Увеличенная высота строки для лучшей читаемости (1.6).
+
+// ===================================
+// 3. ОТСТУПЫ
+// ===================================
+
+// 3.1. EM-шкала
+$spacing-em-xs: 0.5em; 
+$spacing-em-s: 0.8em; 
+$spacing-em-m: 1em; 
+
+// 3.2. REM-шкала 
+$spacing-xxs: 0.2rem; 
+$spacing-xs: 0.5rem; 
+$spacing-s: 0.7rem;
+$spacing-m: 1rem; 
+$spacing-l: 1.2rem;
+$spacing-xl: 1.5rem;
+
+// Отступы для Grid (используются в пикселях)
+$grid-gap-vertical: 50px;
+$grid-gap-horizontal: 30px;
+
+// Специфичный отступ для группы контролов
+$control-group-gap: 1.5em;
+
+// ===================================
+// 4. РАЗМЕРЫ (Sizes) & ГРАНИЦЫ
+// ===================================
+
+// Максимальная высота для блока описания
+$description-max-height: 6.8em;
+
+// Размеры иконок
+$icon-size-default: 1rem;
+$icon-size-md: 1.5rem;
+$icon-size-lg: 2.5rem;
+
+// Радиусы скругления
+$border-radius: 4px;
+
+// ===================================
+// 5. БРЕЙКПОИНТЫ
+// ===================================
+
+$breakpoint-sm: 576px; 
+$breakpoint-md: 768px;
+$breakpoint-lg: 1025px; 
+
+// Максимальная ширина карточки в разных диапазонах
+$card-max-width-m: 300px; // Для мобильных устройств 
+$card-max-width-t: 688px; // Для планшетов
+$card-max-width-d: 420px; // Для десктопов

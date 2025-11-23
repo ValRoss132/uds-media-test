@@ -1,14 +1,12 @@
-$top: 1rem;
-$indent: 1rem;
-$radius: 4px;
-$home-btn-size: 2.5rem;
+@import '../../styles/variables';
+@import '../../styles/mixins';
 
 .imageWrapper {
     position: relative;
     width: 100%;
     
     .image {
-        border-radius: $radius;
+        border-radius: $border-radius;
         aspect-ratio: 4/3;
         object-fit: cover;
         width: 100%;
@@ -17,36 +15,29 @@ $home-btn-size: 2.5rem;
 
     .imageControlsGroup {
         position: absolute;
-        top: $top;
-        right: $indent;
+        top: $spacing-m;
+        right: $spacing-m;
     }
 
     .homeButton {
+        @include hover-effect();
         position: absolute;
-        top: $top;
-        left: $indent;
-        width: $home-btn-size;
-        height: $home-btn-size;
+        top: $spacing-m;
+        left: $spacing-m;
         
         & > svg {
-            width: $home-btn-size;
-            height: $home-btn-size;
-            transition: filter 0.3s ease;
+            width: $icon-size-lg;
+            height: $icon-size-lg;
         }
-        
-        &:hover {
-            & > svg {
-                filter: brightness(0.9);
-            }
-        }
+
     }
 
     .imageDescription {
         position: absolute;
         bottom: 0;
         overflow: hidden;
-        border-bottom-left-radius: $radius;
-        border-bottom-right-radius: $radius;
+        border-bottom-left-radius: $border-radius;
+        border-bottom-right-radius: $border-radius;
     }
 
 }

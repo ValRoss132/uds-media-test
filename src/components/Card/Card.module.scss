@@ -1,14 +1,16 @@
+@import '../../styles/variables';
+@import '../../styles/mixins';
+
 .cardContainer {
     display: flex;
     flex-direction: column;
-    gap: 0.7rem;
-    max-width: 300px;
-    background-color: #fff;
-    color: #000;
+    gap: $spacing-s;
+    max-width: $card-max-width-m;
+    background-color: $color-white;
+    color: $color-primary;
 
     .imageWrapper {
         width: 100%;
-        min-width: 100%;
 
         .image {
             object-fit: cover;
@@ -19,28 +21,22 @@
     .cardInfo {
         display: flex;
         flex-direction: column;
-        gap: 0.7rem;
+        gap: $spacing-s;
 
         .cardButton {
-            font-size: 1rem;
+            @include hover-effect();
+            font-size: $font-size-base;
             width: 100%;
-            padding: 1rem 0;
-            border-radius: 4px;
-            color: #fff;
-            background-color: #F2352A;
-            transition: filter 0.3s ease;
-
-            &:hover {
-                filter: brightness(0.9);
-            }
+            padding: $spacing-m 0;
+            border-radius: $border-radius;
+            color: $color-white;
+            background-color: $color-accent;
         }
     }
-}
 
-@media (min-width: 576px) and (max-width: 1024px) {
-    .cardContainer {
+    @include tablet-landscape {
         flex-direction: row;
-        max-width: 688px;
+        max-width: $card-max-width-t;
         
         .imageWrapper {
             flex: 0 0 50%;
@@ -53,14 +49,11 @@
 
         .cardInfo {
             flex: 1 0 50%;
-            max-width: 50%;
         }
-        
+    }
+
+    @include desktop {
+        max-width: $card-max-width-d;
     }
 }
 
-@media (min-width: 1025px) {
-    .cardContainer {
-        max-width: 420px;
-    }
-}
